@@ -21,6 +21,8 @@ subprocess.run(
         "ca/CaCert.pem",
         "-config",
         "ca/Ca.cnf",
+        "-extensions",
+        "v3_ca",
     ]
 )
 
