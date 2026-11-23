@@ -112,7 +112,8 @@ git checkout release/7.3.0
 ### Application does not start because of linking errors
 
 If your application does not start because of errors related to library linking
-or missing symbols, make sure your LD_LIBRARY_PATH contains `lib` directory within
-Connext installation. Check if the `lib` directory contains PSL library matching
-the value of `psl_library` property and make sure `psl_get_interface` and
-`psl_get_configuration` match the functions provided by this library.
+or missing symbols, make sure your LD_LIBRARY_PATH contains the
+`$NDDSHOME/lib/<architecture>` directory. Check if that directory contains a PSL
+library matching the value of the `psl_library` property and make sure
+`psl_get_interface` and `psl_get_configuration` match the functions provided by
+this library.
