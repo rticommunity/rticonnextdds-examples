@@ -23,18 +23,18 @@ on:
 
 jobs:
   lint-python:
-    runs-on: ubuntu-20.04
+    runs-on: ubuntu-latest
     name: Lint job
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - name: Add scripts to the PATH
         run: echo "${{ github.workspace }}/resources/ci_cd/" >> $GITHUB_PATH
       - name: Set up Python
-        uses: actions/setup-python@v2
+        uses: actions/setup-python@v7
         with:
-          python-version: 3.8
+          python-version: '3.11'
       - name: Install necessary tools
         run: pip install black==22.3.0
       - name: Perform format check in a pull request
